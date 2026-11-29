@@ -87,12 +87,19 @@ public class Text
     // Task 1. Sentences ordered by increasing word count.
     // Why return IEnumerable instead of printing?
     // The model should know nothing about the console. The UI prints, the model hands back data.
+    // Why the Select before OrderBy? WordCount is computed on every call (it walks the tokens).
+    // OrderBy calls its key selector on every comparison, so sorting by a computed property
+    // is O(n log n) recomputations. The Select computes each key exactly once.
     public IEnumerable<Sentence> OrderByWordCount() =>
-        Sentences.OrderBy(s => s.WordCount);
+        Sentences.Select(sentence => (sentence, key: sentence.WordCount))
+                 .OrderBy(item => item.key)
+                 .Select(item => item.sentence);
 
-    // Task 2. Sentences ordered by increasing length in characters.
+    // Task 2. Sentences ordered by increasing length in characters. Same Select trick as above.
     public IEnumerable<Sentence> OrderByLength() =>
-        Sentences.OrderBy(s => s.Length);
+        Sentences.Select(sentence => (sentence, key: sentence.Length))
+                 .OrderBy(item => item.key)
+                 .Select(item => item.sentence);
 
     // Task 3. Words of a given length across all question sentences, without duplicates.
     // Why ToLowerInvariant? "Cat" and "cat" are the same word. Distinct without this would count them as two.

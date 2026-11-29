@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C#: TextTask",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/TextTask/bin/Debug/net8.0/TextTask.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/TextTask",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "C#: ColorPaletteAnalyzer",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/ColorPaletteAnalyzer/bin/Debug/net8.0/ColorPaletteAnalyzer.dll",
+      "args": [
+        "quiet_don.txt",
+        "quiet_don_palette.png"
+      ],
+      "cwd": "${workspaceFolder}/src/ColorPaletteAnalyzer",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

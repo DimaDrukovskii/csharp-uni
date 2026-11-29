@@ -1,0 +1,21 @@
+{
+  "dotnet.defaultSolution": "CSharpUni.sln",
+  "omnisharp.useModernNet": true,
+  "omnisharp.dotNetCliPaths": [
+    "/usr/local/share/dotnet/dotnet"
+  ],
+  "terminal.integrated.env.osx": {
+    "PATH": "/usr/local/share/dotnet:${env:PATH}",
+    "DOTNET_ROOT": "/usr/local/share/dotnet"
+  },
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  },
+  "search.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  },
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}

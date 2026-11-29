@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "process",
+      "command": "/usr/local/share/dotnet/dotnet",
+      "args": [
+        "build",
+        "${workspaceFolder}/CSharpUni.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "test",
+      "type": "process",
+      "command": "/usr/local/share/dotnet/dotnet",
+      "args": [
+        "test",
+        "${workspaceFolder}/CSharpUni.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "clean",
+      "type": "process",
+      "command": "/usr/local/share/dotnet/dotnet",
+      "args": [
+        "clean",
+        "${workspaceFolder}/CSharpUni.sln"
+      ]
+    }
+  ]
+}

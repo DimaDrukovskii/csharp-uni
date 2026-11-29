@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D567B190-AF73-4924-91D6-CCD6EBC527E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorPaletteAnalyzer", "src\ColorPaletteAnalyzer\ColorPaletteAnalyzer.csproj", "{AC4F065F-E15A-48AC-8D08-88F5871E32B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextTask", "src\TextTask\TextTask.csproj", "{5C5C78CE-E859-4B6B-A11F-13E33DC8E715}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{4F435151-F1DA-4E84-80AD-AE751C8748A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextTask.Tests", "tests\TextTask.Tests\TextTask.Tests.csproj", "{E4DD0611-4CD6-47A5-93E1-C90016634BA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorPaletteAnalyzer.Tests", "tests\ColorPaletteAnalyzer.Tests\ColorPaletteAnalyzer.Tests.csproj", "{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC4F065F-E15A-48AC-8D08-88F5871E32B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC4F065F-E15A-48AC-8D08-88F5871E32B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC4F065F-E15A-48AC-8D08-88F5871E32B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC4F065F-E15A-48AC-8D08-88F5871E32B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C5C78CE-E859-4B6B-A11F-13E33DC8E715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C5C78CE-E859-4B6B-A11F-13E33DC8E715}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C5C78CE-E859-4B6B-A11F-13E33DC8E715}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C5C78CE-E859-4B6B-A11F-13E33DC8E715}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4DD0611-4CD6-47A5-93E1-C90016634BA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4DD0611-4CD6-47A5-93E1-C90016634BA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4DD0611-4CD6-47A5-93E1-C90016634BA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4DD0611-4CD6-47A5-93E1-C90016634BA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AC4F065F-E15A-48AC-8D08-88F5871E32B1} = {D567B190-AF73-4924-91D6-CCD6EBC527E4}
+		{5C5C78CE-E859-4B6B-A11F-13E33DC8E715} = {D567B190-AF73-4924-91D6-CCD6EBC527E4}
+		{E4DD0611-4CD6-47A5-93E1-C90016634BA1} = {4F435151-F1DA-4E84-80AD-AE751C8748A2}
+		{5B97C7F0-93E0-4722-9C95-BFC8DD3C5DD5} = {4F435151-F1DA-4E84-80AD-AE751C8748A2}
+	EndGlobalSection
+EndGlobal

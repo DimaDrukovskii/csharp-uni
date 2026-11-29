@@ -6,24 +6,25 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- Анализатор CA1416 предупреждает, что System.Drawing — «только Windows».
+         Здесь это осознанное решение: на macOS он работает через libgdiplus,
+         который копируется в bin ниже. Держать 9 одинаковых warning'ов в сборке
+         смысла нет, поэтому правило выключено именно для этого проекта. -->
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
     <RuntimeHostConfigurationOption Include="System.Drawing.EnableUnixSupport" Value="true" />
   </ItemGroup>
 
-  <!-- A stray Program.cs keeps reappearing next to lab-1.cs (likely a leftover
-       editor autosave). Excluding it here keeps the build green regardless. -->
-  <ItemGroup>
-  <Compile Remove="TextTask/**" />
-</ItemGroup>
-
   <ItemGroup>
     <PackageReference Include="System.Drawing.Common" Version="6.0.0" />
   </ItemGroup>
 
-  <!-- macOS only: copy libgdiplus (installed via `brew install mono-libgdiplus`)
-       into the RID-specific folder System.Drawing.Common probes at runtime. -->
+  <!-- macOS: System.Drawing.Common ищет libgdiplus в RID-папке рядом с приложением,
+       а Homebrew ставит его в /opt/homebrew/lib. Копируем при сборке.
+       Установка: brew install mono-libgdiplus -->
   <ItemGroup Condition="'$([MSBuild]::IsOSPlatform(`OSX`))' == 'true' AND Exists('/opt/homebrew/lib/libgdiplus.dylib')">
     <Content Include="/opt/homebrew/lib/libgdiplus.dylib"
              Link="runtimes/unix/lib/net6.0/libgdiplus.dylib"

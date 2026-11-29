@@ -11,12 +11,16 @@ public static class TextParser
     // worth mentioning during defense.
     private static readonly Regex SentenceRegex = new(@"[^.!?]+[.!?]*");
 
-    // A token is either a word (consecutive letters or digits) or a single punctuation mark.
+    // A token is either a word (letters/digits, possibly with an inner apostrophe or hyphen)
+    // or a single punctuation mark.
     // Why named groups (word / punct)? This way there's no need to check the first character
     // to tell a word from a mark — the group already tells us.
     // Why \p{L}? It matches any letter, Cyrillic or Latin. [a-zA-Z] would miss Cyrillic.
+    // Why the (?:['’-][\p{L}\p{N}]+)* tail? Without it "don't" became don + ' + t,
+    // and "well-known" — two words. An apostrophe inside a word is part of the word;
+    // a leading/trailing one (quote) is still punctuation.
     private static readonly Regex TokenRegex =
-        new(@"(?<word>[\p{L}\p{N}]+)|(?<punct>[^\p{L}\p{N}\s])");
+        new(@"(?<word>[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*)|(?<punct>[^\p{L}\p{N}\s])");
 
     public static Text Parse(string content)
     {
@@ -30,8 +34,10 @@ public static class TextParser
         {
             Sentence sentence = ParseSentence(sentenceMatch.Value, sentenceMatch.Index, lineStarts);
 
-            // A chunk of only whitespace and line breaks produces an empty sentence. Skip it.
-            if (sentence.Tokens.Count > 0)
+            // Пустой кусок (только пробелы и переводы строк) и «предложение» из одних
+            // точек (в «Монте-Кристо» такие разделители глав) отбрасываем: без слов
+            // оно бесполезно для всех пунктов меню и только мусорит в сортировках.
+            if (sentence.WordCount > 0)
             {
                 text.Sentences.Add(sentence);
             }
