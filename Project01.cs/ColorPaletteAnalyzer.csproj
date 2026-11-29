@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.Drawing.EnableUnixSupport" Value="true" />
+  </ItemGroup>
+
+  <!-- A stray Program.cs keeps reappearing next to lab-1.cs (likely a leftover
+       editor autosave). Excluding it here keeps the build green regardless. -->
+  <ItemGroup>
+  <Compile Remove="TextTask/**" />
+</ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Drawing.Common" Version="6.0.0" />
+  </ItemGroup>
+
+  <!-- macOS only: copy libgdiplus (installed via `brew install mono-libgdiplus`)
+       into the RID-specific folder System.Drawing.Common probes at runtime. -->
+  <ItemGroup Condition="'$([MSBuild]::IsOSPlatform(`OSX`))' == 'true' AND Exists('/opt/homebrew/lib/libgdiplus.dylib')">
+    <Content Include="/opt/homebrew/lib/libgdiplus.dylib"
+             Link="runtimes/unix/lib/net6.0/libgdiplus.dylib"
+             CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

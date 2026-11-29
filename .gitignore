@@ -1,0 +1,22 @@
+# Сборка .NET
+bin/
+obj/
+**/bin/
+**/obj/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Локальные настройки редактора и агента (не часть задания)
+.vscode/
+.claude/
+
+# Черновые копии файлов Project03, продублированные вне TextTask/.
+# Рабочая версия проекта живёт в Project03.cs/TextTask/, эти файлы остаются
+# только локально, чтобы не тащить в репозиторий два одинаковых набора.
+Project03.cs/Program.cs
+Project03.cs/Models.cs
+Project03.cs/TextIO.cs
+Project03.cs/Textparser.cs
+Project03.cs/monte_cristo.txt
