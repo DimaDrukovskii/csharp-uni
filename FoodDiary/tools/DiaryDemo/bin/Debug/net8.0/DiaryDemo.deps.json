@@ -1,0 +1,72 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DiaryDemo/1.0.0": {
+        "dependencies": {
+          "FoodDiary.Services": "1.0.0"
+        },
+        "runtime": {
+          "DiaryDemo.dll": {}
+        }
+      },
+      "FoodDiary.DataAccess/1.0.0": {
+        "dependencies": {
+          "FoodDiary.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FoodDiary.DataAccess.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FoodDiary.Domain/1.0.0": {
+        "runtime": {
+          "FoodDiary.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FoodDiary.Services/1.0.0": {
+        "dependencies": {
+          "FoodDiary.DataAccess": "1.0.0",
+          "FoodDiary.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FoodDiary.Services.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DiaryDemo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FoodDiary.DataAccess/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FoodDiary.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FoodDiary.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FoodDiary.Domain/1.0.0": {
+        "runtime": {
+          "FoodDiary.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FoodDiary.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

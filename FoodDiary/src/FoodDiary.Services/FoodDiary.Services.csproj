@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FoodDiary.Services</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FoodDiary.Domain\FoodDiary.Domain.csproj" />
+    <!-- Сервис вызывает хранилище конкретным классом: интерфейс здесь ничего не добавлял,
+         кроме ещё одного имени. Если понадобится подмена — это одна строка рефакторинга. -->
+    <ProjectReference Include="..\FoodDiary.DataAccess\FoodDiary.DataAccess.csproj" />
+  </ItemGroup>
+
+</Project>

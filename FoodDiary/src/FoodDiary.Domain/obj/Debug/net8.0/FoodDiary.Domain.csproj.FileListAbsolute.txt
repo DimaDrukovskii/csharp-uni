@@ -1,0 +1,12 @@
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/bin/Debug/net8.0/FoodDiary.Domain.deps.json
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/bin/Debug/net8.0/FoodDiary.Domain.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/bin/Debug/net8.0/FoodDiary.Domain.pdb
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.AssemblyInfoInputs.cache
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.AssemblyInfo.cs
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.csproj.CoreCompileInputs.cache
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.sourcelink.json
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/refint/FoodDiary.Domain.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/FoodDiary.Domain.pdb
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/Debug/net8.0/ref/FoodDiary.Domain.dll

@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{29DA58FF-A7C8-4F87-B95A-177C7EE1147F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodDiary.Domain", "src\FoodDiary.Domain\FoodDiary.Domain.csproj", "{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodDiary.DataAccess", "src\FoodDiary.DataAccess\FoodDiary.DataAccess.csproj", "{3225E2B1-0F8B-4A95-8D60-C982A581CB3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodDiary.Services", "src\FoodDiary.Services\FoodDiary.Services.csproj", "{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{5E45A297-1153-4401-99AE-ADC1C1ABEA08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryDemo", "tools\DiaryDemo\DiaryDemo.csproj", "{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A198037F-B4A8-41AC-B774-2D49E3FA9E4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodDiary.Tests", "tests\FoodDiary.Tests\FoodDiary.Tests.csproj", "{FFB17225-349B-41B2-A217-E3C2ACDF6B4B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3225E2B1-0F8B-4A95-8D60-C982A581CB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3225E2B1-0F8B-4A95-8D60-C982A581CB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3225E2B1-0F8B-4A95-8D60-C982A581CB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3225E2B1-0F8B-4A95-8D60-C982A581CB3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFB17225-349B-41B2-A217-E3C2ACDF6B4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFB17225-349B-41B2-A217-E3C2ACDF6B4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFB17225-349B-41B2-A217-E3C2ACDF6B4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFB17225-349B-41B2-A217-E3C2ACDF6B4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{77F49C8E-7F8E-4D31-AEF7-331F7A87F2BE} = {29DA58FF-A7C8-4F87-B95A-177C7EE1147F}
+		{3225E2B1-0F8B-4A95-8D60-C982A581CB3A} = {29DA58FF-A7C8-4F87-B95A-177C7EE1147F}
+		{FDC897AF-D5C3-4CC3-BE69-4F05F463F13A} = {29DA58FF-A7C8-4F87-B95A-177C7EE1147F}
+		{E7D9FA7E-1EDF-43B4-95BF-D99A307E6C3E} = {5E45A297-1153-4401-99AE-ADC1C1ABEA08}
+		{FFB17225-349B-41B2-A217-E3C2ACDF6B4B} = {A198037F-B4A8-41AC-B774-2D49E3FA9E4F}
+	EndGlobalSection
+EndGlobal

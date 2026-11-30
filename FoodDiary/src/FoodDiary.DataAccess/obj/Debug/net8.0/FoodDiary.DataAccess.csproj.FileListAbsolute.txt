@@ -1,0 +1,16 @@
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/bin/Debug/net8.0/FoodDiary.DataAccess.deps.json
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/bin/Debug/net8.0/FoodDiary.DataAccess.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/bin/Debug/net8.0/FoodDiary.DataAccess.pdb
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/bin/Debug/net8.0/FoodDiary.Domain.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/bin/Debug/net8.0/FoodDiary.Domain.pdb
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.csproj.AssemblyReference.cache
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.AssemblyInfoInputs.cache
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.AssemblyInfo.cs
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.csproj.CoreCompileInputs.cache
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.sourcelink.json
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiar.1B1DA5CD.Up2Date
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/refint/FoodDiary.DataAccess.dll
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/FoodDiary.DataAccess.pdb
+/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/Debug/net8.0/ref/FoodDiary.DataAccess.dll

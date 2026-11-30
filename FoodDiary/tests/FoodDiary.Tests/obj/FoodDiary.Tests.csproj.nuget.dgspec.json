@@ -1,0 +1,275 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/drukovskijdmitrij/C# lab/FoodDiary/tests/FoodDiary.Tests/FoodDiary.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj",
+        "projectName": "FoodDiary.DataAccess",
+        "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj",
+        "packagesPath": "/Users/drukovskijdmitrij/.nuget/packages/",
+        "outputPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/drukovskijdmitrij/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj",
+        "projectName": "FoodDiary.Domain",
+        "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj",
+        "packagesPath": "/Users/drukovskijdmitrij/.nuget/packages/",
+        "outputPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/drukovskijdmitrij/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/FoodDiary.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/FoodDiary.Services.csproj",
+        "projectName": "FoodDiary.Services",
+        "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/FoodDiary.Services.csproj",
+        "packagesPath": "/Users/drukovskijdmitrij/.nuget/packages/",
+        "outputPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/drukovskijdmitrij/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj"
+              },
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/drukovskijdmitrij/C# lab/FoodDiary/tests/FoodDiary.Tests/FoodDiary.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/drukovskijdmitrij/C# lab/FoodDiary/tests/FoodDiary.Tests/FoodDiary.Tests.csproj",
+        "projectName": "FoodDiary.Tests",
+        "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/tests/FoodDiary.Tests/FoodDiary.Tests.csproj",
+        "packagesPath": "/Users/drukovskijdmitrij/.nuget/packages/",
+        "outputPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/tests/FoodDiary.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/drukovskijdmitrij/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.DataAccess/FoodDiary.DataAccess.csproj"
+              },
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Domain/FoodDiary.Domain.csproj"
+              },
+              "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/FoodDiary.Services.csproj": {
+                "projectPath": "/Users/drukovskijdmitrij/C# lab/FoodDiary/src/FoodDiary.Services/FoodDiary.Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
