@@ -25,6 +25,17 @@
       "cwd": "${workspaceFolder}/src/ColorPaletteAnalyzer",
       "console": "integratedTerminal",
       "stopAtEntry": false
+    },
+    {
+      "name": "C#: Task3 (дневник питания)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/Task3/bin/Debug/net8.0/Task3.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/Task3",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
     }
   ]
 }

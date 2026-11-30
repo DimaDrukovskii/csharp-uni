@@ -3,7 +3,7 @@ using FoodDiary.DataAccess;
 using FoodDiary.Domain;
 using FoodDiary.Services;
 
-namespace DiaryDemo;
+namespace Task3;
 
 // Демо без интерфейса: показывает, что именно вернёт экран.
 // Это не слой представления, а проверочный прогон логики.

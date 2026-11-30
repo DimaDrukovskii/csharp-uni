@@ -14,8 +14,13 @@
 |---|---|---|
 | [`src/ColorPaletteAnalyzer`](src/ColorPaletteAnalyzer) | **ColorPaletteAnalyzer** — поиск названий цветов в тексте и визуализация палитры в PNG | regex, LINQ (`GroupBy`/`ToDictionary`), `record`, морфологическая эвристика по суффиксам, `System.Drawing` |
 | [`src/TextTask`](src/TextTask) | **TextTask** — обработка текста: сортировки, фильтрация, стоп-слова, XML, конкорданс | иерархия классов и полиморфизм, `XmlSerializer`, regex-парсер, `HashSet`/`SortedSet`/`SortedDictionary`, меню и валидация ввода |
+| [`src/Task3`](src/Task3) | **Task3 — дневник питания (FoodDiary)** — калории и БЖУ, каталог продуктов с категориями в XML | предметная модель, сервисы, XML-хранилище, тесты, консольный запуск |
 
-### Лабораторная 1 — ColorPaletteAnalyzer
+Третье задание — дневник питания. В VS Code его основной файл находится в
+[`src/Task3/Program.cs`](src/Task3/Program.cs), а запускной проект называется
+`Task3`.
+
+### Проект 1 — ColorPaletteAnalyzer
 
 Читает текстовый файл, находит упоминания цветов и рисует по ним палитру:
 чем чаще цвет встречается, тем больше клеток он получает.
@@ -27,7 +32,7 @@
 - результат — PNG. Данные для демонстрации лежат рядом: «Тихий Дон»
   (`quiet_don.txt`) и автобиография Франклина (`franklin_autobiography.txt`).
 
-### Лабораторная 3 — TextTask
+### Проект 2 — TextTask (лабораторная 3)
 
 Консольное меню из 9 пунктов; модель ничего не печатает, весь `Console` — в `Program`.
 
@@ -47,9 +52,9 @@
 
 ```
 .
-├── CSharpUni.sln                     решение на 4 проекта
+├── CSharpUni.sln                     решение на 9 проектов
 ├── .editorconfig                     форматирование (UTF-8, LF, 4 пробела)
-├── .vscode/                          build / test / clean + два launch-профиля
+├── .vscode/                          build / test / clean + три launch-профиля
 ├── .github/workflows/ci.yml          CI: restore → build → test на каждый push
 │
 ├── src/
@@ -64,14 +69,23 @@
 │   │   ├── quiet_don.txt, franklin_autobiography.txt     входные данные
 │   │   └── quiet_don_palette.png, franklin_palette.png   результаты
 │   │
-│   └── TextTask/                     Лабораторная 3
-│       ├── TextTask.csproj
-│       ├── Program.cs                меню, единственное место с Console
-│       ├── Models.cs                 Token → Word / Punctuation, Sentence, Text
-│       ├── TextParser.cs             regex-парсер + номера строк
-│       ├── TextIO.cs                 StopWords.Load, XmlExporter.Save
-│       ├── stopwords_en.txt          571 английское стоп-слово
-│       └── monte_cristo.txt          входные данные, 2.8 МБ
+│   ├── TextTask/                     Проект 2 — лабораторная 3
+│   │   ├── TextTask.csproj
+│   │   ├── Program.cs                меню, единственное место с Console
+│   │   ├── Models.cs                 Token → Word / Punctuation, Sentence, Text
+│   │   ├── TextParser.cs             regex-парсер + номера строк
+│   │   ├── TextIO.cs                 StopWords.Load, XmlExporter.Save
+│   │   ├── stopwords_en.txt          571 английское стоп-слово
+│   │   └── monte_cristo.txt          входные данные, 2.8 МБ
+│
+│   └── Task3/                        Проект 3 — дневник питания
+│       ├── Task3.csproj, Program.cs   запуск приложения
+│       ├── Task3.sln                  решение проекта
+│       ├── Domain/                    продукты, приёмы пищи, суточная норма
+│       ├── DataAccess/                чтение каталога из XML
+│       ├── Services/                  сценарии дневника
+│       ├── data/catalog.xml           категории и продукты
+│       └── tests/FoodDiary.Tests/     тесты проекта
 │
 └── tests/
     ├── TextTask.Tests/               41 тест
@@ -101,6 +115,10 @@ dotnet run -- franklin_autobiography.txt franklin_palette.png
 # Лабораторная 3 (файлы ищутся относительно текущей папки)
 cd src/TextTask
 dotnet run
+
+# Третье задание — дневник питания
+cd src/Task3
+dotnet run
 ```
 
 На macOS `System.Drawing` работает через libgdiplus: `brew install mono-libgdiplus`.
@@ -126,8 +144,12 @@ Testing (колба): все тесты видны деревом, запуск�
 точкой останова. Горячая клавиша `Ctrl+Shift+P` → `Test: Run All Tests`.
 Или `Cmd+Shift+B` для сборки и задача **test** из `.vscode/tasks.json`.
 
-**Итого 68 тестов:** 41 на `TextTask` (парсер, модель, конкорданс, XML, стоп-слова)
-и 27 на `ColorPaletteAnalyzer` (поиск корней с суффиксами, раскладка палитры).
+FoodDiary-тесты лежат в `src/Task3/tests/FoodDiary.Tests` и входят в корневое
+решение `CSharpUni.sln`.
+
+**Итого 68 тестов** для первых двух заданий: 41 на `TextTask` (парсер, модель,
+конкорданс, XML, стоп-слова) и 27 на `ColorPaletteAnalyzer` (поиск корней с
+суффиксами, раскладка палитры). У третьего задания отдельный набор тестов.
 
 ## Ограничения прототипа
 

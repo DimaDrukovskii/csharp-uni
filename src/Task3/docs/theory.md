@@ -17,7 +17,7 @@
 ## 2. Три слоя и правило зависимостей
 
 ```
-   DiaryDemo (демо)          [Presentation появится позже]
+   Task3 (консольный запуск) [Presentation появится позже]
         │
         ▼
   FoodDiary.Services          сценарии: «добавь продукт», «посчитай остаток»
@@ -30,7 +30,7 @@ FoodDiary.DataAccess   FoodDiary.Domain
 
 Правило одно и оно главное: **стрелки идут только вниз**. Домен не знает ни про файлы, ни про сервисы, ни про консоль. Проверяется это не словами, а файлами проектов:
 
-- `FoodDiary.Domain.csproj` — **ни одной ссылки**;
+- `Domain/FoodDiary.Domain.csproj` — **ни одной ссылки**;
 - `FoodDiary.DataAccess.csproj` — ссылка только на `Domain`;
 - `FoodDiary.Services.csproj` — ссылки на `Domain` и `DataAccess`;
 - демо — ссылка только на `Services`.
@@ -286,19 +286,19 @@ ValidateRange(nameof(WeightKg), () => WeightKg, 30m, 300m);
 
 ```bash
 # 1. У домена нет зависимостей
-grep -c ProjectReference src/FoodDiary.Domain/FoodDiary.Domain.csproj   # 0
+grep -c ProjectReference Domain/FoodDiary.Domain.csproj   # 0
 
 # 2. XML читается в одном месте
 grep -rl "XDocument" src --include=*.cs                                  # только CatalogStorage.cs
 
 # 3. Домен не знает про консоль
-grep -rn "Console" src/FoodDiary.Domain --include=*.cs                    # пусто
+grep -rn "Console" Domain --include=*.cs                    # пусто
 
 # 4. Тесты зелёные
 dotnet test
 
 # 5. Сценарий целиком — один запуск
-dotnet run --project tools/DiaryDemo
+dotnet run --project Task3.csproj
 ```
 
 ---

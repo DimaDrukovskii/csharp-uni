@@ -5,15 +5,15 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>DiaryDemo</RootNamespace>
+    <RootNamespace>Task3</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\FoodDiary.Services\FoodDiary.Services.csproj" />
+    <ProjectReference Include="Services\FoodDiary.Services.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\..\data\catalog.xml" Link="data\catalog.xml" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="data\catalog.xml" Link="data\catalog.xml" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

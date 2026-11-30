@@ -8,10 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\FoodDiary.Domain\FoodDiary.Domain.csproj" />
+    <ProjectReference Include="..\Domain\FoodDiary.Domain.csproj" />
     <!-- Сервис вызывает хранилище конкретным классом: интерфейс здесь ничего не добавлял,
          кроме ещё одного имени. Если понадобится подмена — это одна строка рефакторинга. -->
-    <ProjectReference Include="..\FoodDiary.DataAccess\FoodDiary.DataAccess.csproj" />
+    <ProjectReference Include="..\DataAccess\FoodDiary.DataAccess.csproj" />
   </ItemGroup>
 
 </Project>

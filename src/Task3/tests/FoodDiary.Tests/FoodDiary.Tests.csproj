@@ -19,9 +19,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\FoodDiary.Domain\FoodDiary.Domain.csproj" />
-    <ProjectReference Include="..\..\src\FoodDiary.DataAccess\FoodDiary.DataAccess.csproj" />
-    <ProjectReference Include="..\..\src\FoodDiary.Services\FoodDiary.Services.csproj" />
+    <ProjectReference Include="..\..\Domain\FoodDiary.Domain.csproj" />
+    <ProjectReference Include="..\..\DataAccess\FoodDiary.DataAccess.csproj" />
+    <ProjectReference Include="..\..\Services\FoodDiary.Services.csproj" />
   </ItemGroup>
 
 </Project>
